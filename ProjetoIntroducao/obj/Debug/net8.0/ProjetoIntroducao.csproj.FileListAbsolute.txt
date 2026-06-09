@@ -1,0 +1,14 @@
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/bin/Debug/net8.0/ProjetoIntroducao
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/bin/Debug/net8.0/ProjetoIntroducao.deps.json
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/bin/Debug/net8.0/ProjetoIntroducao.runtimeconfig.json
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/bin/Debug/net8.0/ProjetoIntroducao.dll
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/bin/Debug/net8.0/ProjetoIntroducao.pdb
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/obj/Debug/net8.0/ProjetoIntroducao.GeneratedMSBuildEditorConfig.editorconfig
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/obj/Debug/net8.0/ProjetoIntroducao.AssemblyInfoInputs.cache
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/obj/Debug/net8.0/ProjetoIntroducao.AssemblyInfo.cs
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/obj/Debug/net8.0/ProjetoIntroducao.csproj.CoreCompileInputs.cache
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/obj/Debug/net8.0/ProjetoIntroducao.dll
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/obj/Debug/net8.0/refint/ProjetoIntroducao.dll
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/obj/Debug/net8.0/ProjetoIntroducao.pdb
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/obj/Debug/net8.0/ProjetoIntroducao.genruntimeconfig.cache
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/obj/Debug/net8.0/ref/ProjetoIntroducao.dll
