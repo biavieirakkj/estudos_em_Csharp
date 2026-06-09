@@ -12,3 +12,4 @@
 /home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/obj/Debug/net8.0/ProjetoIntroducao.pdb
 /home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/obj/Debug/net8.0/ProjetoIntroducao.genruntimeconfig.cache
 /home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/obj/Debug/net8.0/ref/ProjetoIntroducao.dll
+/home/beatriz/Documentos/github/estudos_em_Csharp/ProjetoIntroducao/obj/Debug/net8.0/ProjetoIntroducao.sourcelink.json
